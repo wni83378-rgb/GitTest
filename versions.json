@@ -1,0 +1,26 @@
+{
+  "ExternalTools": {
+    "LinkedModelToolkit": {
+      "Version": "1.2.5.0",
+      "DownloadUrl": "https://github.com/YourOrg/Releases/Toolkit_v1.2.5.msi",
+      "ReleaseNotes": "Added automated QA checks for linked coordinates.",
+      "Mandatory": false,
+      "MinRevitVersion": 2024
+    },
+    "RenumberingUtility": {
+      "Version": "2.0.1.0",
+      "DownloadUrl": "https://github.com/YourOrg/Releases/Renumber_v2.0.1.msi",
+      "ReleaseNotes": "Fixed a crash when renumbering nested families.",
+      "Mandatory": true,
+      "MinRevitVersion": 2022
+    },
+    "Plant3DConnector": {
+      "Version": "1.1.0.0",
+      "DownloadUrl": "https://github.com/YourOrg/Releases/Plant3D_v1.1.0.msi",
+      "ReleaseNotes": "Improved mapping for specialized pipe fittings.",
+      "Mandatory": false,
+      "MinRevitVersion": 2023
+    }
+  },
+  "GlobalMessage": "Server maintenance scheduled for Sunday."
+}
